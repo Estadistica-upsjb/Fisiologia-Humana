@@ -1,0 +1,3 @@
+﻿Modelo,MAE_lat_min,RMSE_lat_min,R2,N_train,N_test
+Regresion_lineal,5.156,6.459,0.281,375,125
+Random_Forest,5.44,6.842,0.193,375,125
