@@ -1,0 +1,23 @@
+﻿Sistema,Variable,Valor,Unidad,Tipo de dato,Nota
+Cardiovascular,Frecuencia cardíaca,70,latidos/min,SIMULADO,Ejemplo de adulto en reposo; no es dato de paciente
+Cardiovascular,Presión sistólica,118,mmHg,SIMULADO,Dato sintético para practicar cálculo de PAM
+Cardiovascular,Presión diastólica,76,mmHg,SIMULADO,Dato sintético para practicar cálculo de PAM
+Cardiovascular,Volumen sistólico,72,mL/latido,SIMULADO,Dato sintético para cálculo de gasto cardíaco
+Respiratorio,Volumen corriente,0.50,L,SIMULADO,Ejemplo didáctico
+Respiratorio,Frecuencia respiratoria,14,respiraciones/min,SIMULADO,Ejemplo didáctico
+Respiratorio,Espacio muerto fisiológico,0.15,L,SIMULADO,Valor aproximado usado en ejercicio
+Renal,Flujo urinario,1.0,mL/min,SIMULADO,Ejemplo de depuración; no representa rango normal
+Renal,Concentración urinaria de sustancia X,100,mg/dL,SIMULADO,Analito ficticio para ejercicio de depuración
+Renal,Concentración plasmática de sustancia X,1,mg/dL,SIMULADO,Analito ficticio para ejercicio de depuración
+Endocrino,Glucosa en ayunas,92,mg/dL,SIMULADO,Ejemplo didáctico; no dato clínico real
+Endocrino,TSH,2.1,mIU/L,SIMULADO,Ejemplo didáctico; interpretar con laboratorio y contexto
+Hematología,Hemoglobina,14.2,g/dL,SIMULADO,Ejemplo didáctico; no asignado a sexo o altitud
+Nervioso,Potencial de reposo,-70,mV,SIMULADO,Valor didáctico típico
+Nervioso,Umbral de disparo,-55,mV,SIMULADO,Valor didáctico típico
+Muscular,Fuerza isométrica relativa,100,% basal,SIMULADO,Serie sintética para graficar fatiga; no valor clínico
+Muscular,Fuerza tras 30 s,82,% basal,SIMULADO,Serie sintética para graficar fatiga
+Muscular,Fuerza tras 60 s,65,% basal,SIMULADO,Serie sintética para graficar fatiga
+Muscular,Fuerza tras 90 s,52,% basal,SIMULADO,Serie sintética para graficar fatiga
+Digestivo,pH gástrico en ayunas,2,adimensional,SIMULADO,Valor ilustrativo dentro de rango fisiológico aproximado
+Reproductor,Duración del ciclo,28,días,SIMULADO,Ejemplo de ciclo; no representa todas las personas
+Termorregulación,Temperatura corporal,36.8,°C,SIMULADO,Ejemplo didáctico
