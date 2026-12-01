@@ -1,6 +1,6 @@
 # Sistema nervioso – Fisiología humana
 
-**Nivel:** universitario – Medicina Humana  
+**Nivel:**  Medicina Humana  
 **Unidad:** Fisiología del sistema nervioso  
 **Propósito:** explicar cómo el sistema nervioso recibe, integra y transmite información para coordinar respuestas motoras, autónomas, cognitivas y homeostáticas.
 
